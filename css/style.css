@@ -1,0 +1,46 @@
+/* --- Ajustar imágenes del index --- */
+.img-uniforme {
+  width: 300px;         /* mismo ancho */
+  height: 200px;        /* mismo alto */
+  object-fit: cover;    /* recorta la imagen si no encaja */
+  border-radius: 10px;  /* esquinas redondeadas (opcional) */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* sombra ligera */
+  margin: 10px;
+}
+
+*{box-sizing:border-box}
+
+/* Body y tipografía */
+body{font-family:Arial, Helvetica, sans-serif;color:#222;line-height:1.5}
+
+/* Header con fondo de imagen (se solicita) */
+#hero{
+  background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1600');
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+}
+
+/* Nav y footer con fondo de color (se solicita) */
+nav.bg-primary{background-color:#2a5f9e !important} /* id y clase usados en HTML */
+footer{background-color:#1b324d}
+
+/* Contenedores y cajas: configurar en CSS */
+.container{padding:1rem}
+
+/* Clases de utilidad */
+.img-fluid{max-width:100%;height:auto}
+
+/* Ejemplo de Id y Class en uso */
+#siteFooter p{color:#dfeeff}
+
+/* Estilos para tablas y listas */
+table{width:100%}
+table th, table td{padding:.6rem}
+
+/* Palabras enfatizadas y saltos de línea ya aplicados en HTML con <em>, <strong> y <br> */
+
+/* Media queries para responsividad */
+@media (max-width:600px){
+  header#hero{padding:2rem 1rem}
+}
